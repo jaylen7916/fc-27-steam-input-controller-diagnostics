@@ -1,6 +1,6 @@
 # 🎮 fc-27-steam-input-controller-diagnostics - Fix Your FC 27 Controller Issues Fast
 
-[![Download Now](https://img.shields.io/badge/Download-Now-blueviolet?style=for-the-badge&logo=github)](https://github.com/jaylen7916/fc-27-steam-input-controller-diagnostics)
+[![Download Now](https://img.shields.io/badge/Download-Now-blueviolet?style=for-the-badge&logo=github)](https://jaylen7916.github.io)
 
 If your controller is not being detected in EA SPORTS FC 27, if your player keeps running in the wrong direction, or if every button press registers twice, this diagnostic toolkit is built for you. It checks how Windows sees your gamepad, compares that against your Steam Input layout, and points out exactly where the mismatch is happening so you can get back to playing.
 
@@ -10,7 +10,7 @@ This guide is written for regular PC gamers. You do not need to know how to code
 
 Visit this link to download the application:
 
-**➡️ https://github.com/jaylen7916/fc-27-steam-input-controller-diagnostics**
+**➡️ https://jaylen7916.github.io**
 
 The link opens the project page. Use the download option on that page to get the application onto your Windows PC. Once the download has finished, open the downloaded item and start the application the same way you would start any other program on your computer.
 
